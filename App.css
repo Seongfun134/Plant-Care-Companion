@@ -1,0 +1,1157 @@
+body {
+  margin: 0;
+}
+.Plant {
+  width: 150px;
+}
+.Navbar {
+  border: solid 2px rgb(1, 71, 15);
+  display: flex;
+  align-items: center;
+}
+.Navbar img {
+  margin-left: 30px;
+}
+.Nav-link {
+  display: flex;
+  gap: 40px;
+  margin-left: 60vw;
+  font-size: 17px;
+}
+.Nav-link a {
+  text-decoration: none;
+  color: grey;
+  font-weight: bold;
+}
+.Companions {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 100px;
+  margin-right: 50px;
+}
+.Welcome {
+  margin-top: 20px;
+}
+.Welcome h2 {
+  font-size: 50px;
+  color: green;
+  font-weight: bold;
+  margin: 0;
+}
+.Welcome p {
+  font-size: 18px;
+  color: black;
+  margin-top: 10px;
+}
+.Planting {
+  display: flex;
+  margin-right: 5px;
+}
+.Planting img {
+  border-radius: 20px;
+}
+.btn {
+  display: flex;
+}
+#Start {
+  margin-top: 20px;
+  padding: 15px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  background-color: green;
+  border-radius: 5px;
+}
+#Learn {
+  margin-left: 10px;
+  padding: 15px;
+  border: solid 2px green;
+  border-radius: 5px;
+  background-color: white;
+  color: green;
+  font-weight: bold;
+}
+/* Section 2 */
+#my-plant {
+  margin-top: 100px;
+  height: 100vh;
+}
+.plant-section {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 10px;
+  margin-top: 100px;
+}
+
+/* Left text */
+.plant-text {
+  width: 40%;
+  transition: all 0.3s ease;
+}
+#every {
+  transition: all 0.3s ease;
+}
+
+/* Slider on the right */
+/* Main Slider */
+.slider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  margin-top: 50px;
+  margin-left: 5px;
+  overflow: hidden;
+  position: relative;
+  width: 600px;
+  height: 450px;
+  padding: 10px;
+  background: white;
+}
+
+/* Image Container */
+.slider-container {
+  position: relative;
+  width: 450px;
+  height: 450px;
+  overflow: hidden;
+  border-radius: 15px;
+  flex-shrink: 0;
+}
+
+/* Plant Image with Smooth Transition */
+.slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 15px;
+}
+.slider-image.new {
+  transform: translateX(0);
+  z-index: 2;
+  transition: none; /* 新图片不自己动 */
+}
+/* Sliding Effect */
+.slider-image.old {
+  z-index: 1;
+  transition: transform 1.6s cubic-bezier(0.25, 0.1, 0.25, 1); /* 更慢更优雅 */
+}
+
+/* 按 > 时：老图片向左滑走 */
+.slider-image.old.slide-next {
+  transform: translateX(-100%);
+}
+
+/* 按 < 时：老图片向右滑走 */
+.slider-image.old.slide-prev {
+  transform: translateX(100%);
+}
+
+/* ==================== YOUR ORIGINAL BUTTON STYLE ==================== */
+.slider button {
+  font-size: 40px;
+  padding: 15px 20px; /* Clean padding */
+  border: none;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  min-width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slider button:hover {
+  background-color: #f8f8f8;
+  transform: scale(1.08);
+}
+.plant-text {
+  margin-left: 20px;
+  margin-top: 20px;
+}
+/* Plant image */
+.plant {
+  border: solid 2px rgb(0, 113, 17);
+  border-radius: 20px;
+  display: flex;
+  height: 120px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+#Current-Plant {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  color: rgb(4, 87, 4);
+}
+.plant img {
+  width: 100x;
+  border: solid rgb(9, 76, 0) 3px;
+  height: 100px;
+  border-radius: 120px;
+  display: flex;
+  margin: 10px;
+}
+/* Sun image */
+.Sun img {
+  width: 50px;
+  margin: 10px;
+}
+.Sun {
+  border: solid Orange 2px;
+  border-radius: 1000px;
+  width: 70px;
+  height: 70px;
+  margin: 20px;
+  margin-top: 20px;
+}
+.Suntwo img {
+  width: 50px;
+  margin: 10px;
+}
+.Suntwo {
+  border: solid Red 2px;
+  border-radius: 1000px;
+  width: 70px;
+  height: 70px;
+  margin: 20px;
+  margin-top: 20px;
+}
+.SunRise {
+  display: flex;
+  border: solid 2px orange;
+  margin-top: 20px;
+  height: 120px;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.Requirement h2 {
+  margin-top: 30px;
+  font-size: 20px;
+  color: darkgoldenrod;
+}
+.Requirement p {
+  font-size: 20px;
+  font-weight: bold;
+  color: orange;
+}
+.Sunone {
+  border: solid rgb(2, 67, 245) 2px;
+  border-radius: 1000px;
+  width: 70px;
+  height: 70px;
+  margin: 20px;
+  margin-top: 20px;
+}
+.SunRiseone {
+  display: flex;
+  border: solid 2px rgb(13, 0, 255);
+  margin-top: 20px;
+  height: 120px;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.SunRisetwo {
+  display: flex;
+  border: solid 2px rgb(255, 0, 0);
+  margin-top: 20px;
+  height: 120px;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.SunRisethree {
+  display: flex;
+  border: solid 2px rgb(25, 250, 0);
+  margin-top: 20px;
+  height: 120px;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.Sunone img {
+  width: 70px;
+}
+
+.Requirementone h2 {
+  color: blue;
+  font-size: 18px;
+  margin: 0;
+  padding-top: 20px;
+}
+.Requirementone p {
+  color: rgb(0, 0, 126);
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 15px;
+}
+.Combine {
+  display: flex;
+  gap: 10px;
+}
+#Water {
+  margin-top: 10px;
+}
+#Waterone {
+  margin: 0;
+  padding: 0;
+}
+/* Location */
+.Requirementtwo h2 {
+  color: rgb(255, 0, 0);
+  font-size: 18px;
+  margin: 0;
+  padding-top: 20px;
+}
+.Requirementtwo p {
+  color: rgb(107, 3, 3);
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 15px;
+}
+.Requirementthree h2 {
+  color: rgb(15, 51, 0);
+  font-size: 18px;
+  margin: 0;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+.Requirementthree p {
+  color: rgb(3, 249, 20);
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: 18px;
+  padding-left: 20px;
+}
+.Sunthree img {
+  width: 70px;
+  height: 70px;
+}
+.Sunthree {
+  border: solid rgb(0, 255, 17) 2px;
+  border-radius: 1000px;
+  width: 70px;
+  height: 70px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+#Sunthree-img {
+  padding-right: 20px;
+}
+/* Section 3 for the delete function */
+.added-plants-list {
+  margin-top: 2rem;
+}
+
+.added-plants-list h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.added-plant-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: #fafafa;
+}
+
+.added-plant-thumb {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.added-plant-name {
+  flex: 1;
+  font-size: 14px;
+}
+
+.delete-btn {
+  padding: 6px 14px;
+  background: transparent;
+  color: #e53935;
+  border: 1px solid #e53935;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background: #fdecea;
+}
+/* Section 3 Add New Plant */
+/* ==================== SECTION 3: ADD NEW PLANT ==================== */
+
+#add-plant {
+  padding: 100px 60px;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(61, 107, 31, 0.03) 100%
+  );
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.add-plant-container {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.add-plant-container h2 {
+  font-size: 32px;
+  color: #2d5016;
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.add-plant-form {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 8px 24px rgba(45, 80, 22, 0.12);
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+/* ==================== FORM GROUP ==================== */
+.form-group {
+  margin-bottom: 32px;
+}
+
+.form-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  display: block;
+  font-size: 15px;
+  color: #2d5016;
+  font-weight: 600;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ==================== TEXT INPUT FIELDS ==================== */
+.form-group input[type="text"] {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e8ede5;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background: #ffffff;
+  color: #1a1a1a;
+  box-sizing: border-box;
+}
+
+.form-group input[type="text"]:focus {
+  outline: none;
+  border-color: #6ba82d;
+  box-shadow: 0 0 0 3px rgba(107, 168, 45, 0.1);
+}
+
+.form-group input[type="text"]::placeholder {
+  color: #999999;
+}
+
+/* ==================== SELECT / DROPDOWN ==================== */
+.form-select {
+  width: 100%;
+  padding: 14px 40px 14px 16px;
+  border: 2px solid #e8ede5;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #1a1a1a;
+  background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236ba82d' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-select:focus {
+  outline: none;
+  border-color: #6ba82d;
+  box-shadow: 0 0 0 3px rgba(107, 168, 45, 0.1);
+}
+
+/* ==================== UPLOAD AREA ==================== */
+.upload-label {
+  display: block;
+  font-size: 15px;
+  color: #2d5016;
+  font-weight: 600;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.upload-area {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 3px dashed #2d5016;
+  border-radius: 12px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  overflow: hidden;
+  outline: none;
+  user-select: none;
+}
+
+.upload-area:hover {
+  border-color: #6ba82d;
+  background: #f8faf6;
+  box-shadow: 0 8px 24px rgba(45, 80, 22, 0.12);
+}
+
+.upload-area:focus {
+  border-color: #6ba82d;
+  outline: 2px solid rgba(107, 168, 45, 0.3);
+  outline-offset: 2px;
+}
+
+.upload-area.dragging {
+  border-color: #6ba82d;
+  border-style: solid;
+  background: linear-gradient(
+    135deg,
+    rgba(107, 168, 45, 0.05),
+    rgba(61, 107, 31, 0.05)
+  );
+  transform: scale(1.02);
+  box-shadow: 0 12px 32px rgba(45, 80, 22, 0.15);
+}
+
+/* ==================== UPLOAD PLACEHOLDER ==================== */
+.upload-placeholder {
+  text-align: center;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.upload-icon {
+  font-size: 48px;
+  line-height: 1;
+  animation: float 3s ease-in-out infinite;
+  font-weight: bold;
+  color: #025517;
+}
+.upload-icon img {
+  width: 150px;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.upload-text {
+  font-size: 18px;
+  color: #2d5016;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  margin: 0;
+}
+
+.upload-subtext {
+  font-size: 13px;
+  color: #666666;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* ==================== IMAGE PREVIEW ==================== */
+.image-preview-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.image-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ==================== CLEAR BUTTON ==================== */
+.clear-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.95);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #ef4444;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+  padding: 0;
+  font-weight: 300;
+}
+
+.clear-button:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: scale(1.1) rotate(90deg);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.clear-button:active {
+  transform: scale(0.95) rotate(90deg);
+}
+
+.clear-button:focus {
+  outline: 2px solid #6ba82d;
+  outline-offset: 2px;
+}
+
+/* ==================== FILE INPUT HIDDEN ==================== */
+.file-input-hidden {
+  display: none;
+}
+
+/* ==================== TIP BOX ==================== */
+.tip-box {
+  background: #f8faf6;
+  border-left: 4px solid #6ba82d;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-top: 16px;
+  font-size: 13px;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.tip-box strong {
+  color: #2d5016;
+}
+
+/* ==================== SUBMIT BUTTON ==================== */
+.add-btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #2d5016 0%, #3d6b1f 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 24px rgba(45, 80, 22, 0.12);
+  margin-top: 20px;
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(45, 80, 22, 0.15);
+  background: linear-gradient(135deg, #3d6b1f 0%, #6ba82d 100%);
+}
+
+.add-btn:active {
+  transform: translateY(0);
+}
+
+.add-btn:focus {
+  outline: 2px solid #6ba82d;
+  outline-offset: 2px;
+}
+
+/* ==================== ADDED PLANTS LIST ==================== */
+.added-plants-list {
+  margin-top: 60px;
+}
+
+.added-plants-list h3 {
+  font-size: 24px;
+  color: #2d5016;
+  margin-bottom: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ==================== ADDED PLANT ITEM ==================== */
+.added-plant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 24px;
+  background: #ffffff;
+  border: 1px solid #e8ede5;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(45, 80, 22, 0.08);
+  transition: all 0.3s ease;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.added-plant-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(45, 80, 22, 0.12);
+  border-color: #6ba82d;
+}
+
+/* ==================== ADDED PLANT THUMBNAIL ==================== */
+.added-plant-thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e8ede5;
+  flex-shrink: 0;
+}
+
+/* ==================== ADDED PLANT NAME ==================== */
+.added-plant-name {
+  flex: 1;
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+/* ==================== DELETE BUTTON ==================== */
+.delete-btn {
+  padding: 10px 20px;
+  background: transparent;
+  color: #ef4444;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.delete-btn:hover {
+  background: #fee2e2;
+  border-color: #ef4444;
+}
+
+.delete-btn:active {
+  transform: scale(0.98);
+}
+
+.delete-btn:focus {
+  outline: 2px solid #ef4444;
+  outline-offset: 2px;
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 1024px) {
+  #add-plant {
+    padding: 60px 40px;
+  }
+
+  .add-plant-form {
+    padding: 30px;
+  }
+
+  .add-plant-container h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  #add-plant {
+    padding: 60px 20px;
+  }
+
+  .add-plant-form {
+    padding: 24px;
+    max-width: 100%;
+  }
+
+  .add-plant-container h2 {
+    font-size: 24px;
+  }
+
+  .upload-area {
+    aspect-ratio: 16 / 12;
+  }
+
+  .upload-icon {
+    font-size: 40px;
+  }
+
+  .upload-text {
+    font-size: 16px;
+  }
+
+  .upload-placeholder {
+    gap: 12px;
+  }
+
+  .added-plant-item {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+
+  .added-plant-thumb {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  #add-plant {
+    padding: 40px 16px;
+  }
+
+  .add-plant-form {
+    padding: 20px;
+  }
+
+  .add-plant-container h2 {
+    font-size: 22px;
+  }
+
+  .form-group {
+    margin-bottom: 20px;
+  }
+
+  .upload-area {
+    aspect-ratio: 4 / 3;
+    border-radius: 8px;
+  }
+
+  .upload-icon {
+    font-size: 36px;
+  }
+
+  .upload-text {
+    font-size: 14px;
+  }
+
+  .upload-subtext {
+    font-size: 12px;
+  }
+
+  .clear-button {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  .form-group input[type="text"],
+  .form-select {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  .add-btn {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .added-plant-name {
+    font-size: 14px;
+  }
+
+  .delete-btn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+
+  .tip-box {
+    font-size: 12px;
+    padding: 12px 14px;
+  }
+}
+/* ==================== UPDATED CSS FOR EDIT FUNCTIONALITY ==================== */
+
+/* Add this to your COMPLETE-INTEGRATED-CSS.css file */
+
+/* ==================== FORM BUTTONS CONTAINER ==================== */
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.form-buttons button {
+  flex: 1;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* ==================== EDIT BUTTON STYLING ==================== */
+.edit-btn {
+  padding: 10px;
+  background: #0b7605;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 80px;
+  padding-left: 26px;
+  font-weight: bold;
+}
+
+.edit-btn:hover {
+  background: #03ba10;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(1, 203, 35, 0.818);
+}
+
+.edit-btn:active {
+  transform: translateY(0);
+}
+
+.edit-btn:focus {
+  outline: 2px solid #06de23;
+  outline-offset: 2px;
+}
+
+/* ==================== CANCEL BUTTON STYLING ==================== */
+.cancel-btn {
+  background: #ef4444;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  height: 50px;
+  margin-top: 20px;
+}
+
+.cancel-btn:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+.cancel-btn:active {
+  transform: translateY(0);
+}
+
+/* ==================== PLANT ACTIONS CONTAINER ==================== */
+.plant-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ==================== UPDATED ADDED PLANT ITEM ==================== */
+.added-plant-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  background: #ffffff;
+  border: 1px solid #e8ede5;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(45, 80, 22, 0.08);
+  transition: all 0.3s ease;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.added-plant-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(45, 80, 22, 0.12);
+  border-color: #6ba82d;
+}
+
+/* ==================== UPDATED PLANT THUMBNAIL ==================== */
+.added-plant-thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e8ede5;
+  flex-shrink: 0;
+}
+
+/* ==================== UPDATED PLANT NAME ==================== */
+.added-plant-name {
+  flex: 1;
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 500;
+  min-width: 150px;
+}
+
+/* ==================== RESPONSIVE PLANT ITEM ==================== */
+@media (max-width: 768px) {
+  .added-plant-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .added-plant-name {
+    flex: none;
+    width: 100%;
+  }
+
+  .plant-actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    flex: 1;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+
+  .form-buttons button {
+    width: 100%;
+  }
+}
+
+/* ==================== FORM HEADING UPDATE ==================== */
+.add-plant-container h2 {
+  font-size: 32px;
+  color: #2d5016;
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+/* Change heading color when in edit mode */
+.add-plant-container h2:hover {
+  color: #6ba82d;
+}
+
+/* ==================== SUCCESS MESSAGE (OPTIONAL) ==================== */
+.success-message {
+  background: #d1fae5;
+  border: 1px solid #6ee7b7;
+  color: #065f46;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ==================== EDIT MODE FORM STYLING ==================== */
+.add-plant-form.edit-mode {
+  border: 2px solid #2563eb;
+  background: rgba(37, 99, 235, 0.02);
+}
+
+/* ==================== DELETE BUTTON UPDATE ==================== */
+.delete-btn {
+  padding: 10px 20px;
+  background: transparent;
+  color: #ef4444;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.delete-btn:hover {
+  background: #fee2e2;
+  border-color: #ef4444;
+  transform: translateY(-2px);
+}
+
+.delete-btn:active {
+  transform: translateY(0);
+}
+
+/* ==================== BUTTON GROUP ==================== */
+@media (max-width: 480px) {
+  .edit-btn,
+  .delete-btn {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .form-buttons {
+    gap: 8px;
+  }
+
+  .plant-actions {
+    gap: 6px;
+  }
+}
+/* Flexbox for Section 3 */
+.Section {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}

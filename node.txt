@@ -1,0 +1,6 @@
+The meaning of null is dont have anything inside or it is empty
+isDragging     → Is the user dragging?
+isEditMode     → Is the user editing?
+editingIndex   → Which plant is being edited?
+fileInputRef   → Where is the file input box?
+uploadAreaRef  → Where is the upload area?
